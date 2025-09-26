@@ -13,6 +13,8 @@ Sisselog - kasutajatunnus, parool
   - Profile
 
 * Mänguga liitumine
+ - public mängude list
+ - mängijate arv, reeglid
 
 * Mängu loomine
 nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
@@ -29,6 +31,7 @@ kui on võimalik siis saad valida transpordi
 mängu saab alustada kui on vähemalt 3 mängijat
 
 * Kaart punktidena
+ - 
 
 * Käikude tegemine
 saad valida millega ja kuhu liigud
