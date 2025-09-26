@@ -1,9 +1,22 @@
-1. 1. 1. Welcome to the ScotlandYard wiki!
+1. Welcome to the ScotlandYard wiki!
 
 * Mängu loomine
+nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
+ - Game length
+ - Players amount 3-6
+ - Multiple player char
+ - Mr x ( random, creator )
+ - Private/Public game
+
 * Kaart punktidena
+
 * Lobby
+ - Create game button
+ - Join game button
+ - Profile
+
 * Mänguga liitumine
+
 * Käikude tegemine
 saad valida millega ja kuhu liigud
 mr x saab ka kasutada oma special kaarte 
