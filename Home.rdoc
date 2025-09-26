@@ -40,6 +40,7 @@
 * Käikude tegemine
   - saad valida millega ja kuhu liigud
   - mr x saab ka kasutada oma special kaarte 
+  - kui mr x'i käigud saavad täis (24 käiku)
 
 * Mängu lõpetamise tingimused
   - kui käigu kaardid saavad otsa on mäng läbi
