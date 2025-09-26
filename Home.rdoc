@@ -2,10 +2,10 @@
 
 
 * Konto loomine
-saad registreerida ennast 
-saad sisse logida. 
-Reg - tel nr/email, parool, kasutajatunnus
-Sisselog - kasutajatunnus, parool
+  - saad registreerida ennast 
+  - saad sisse logida. 
+  - Reg - tel nr/email, parool, kasutajatunnus
+  - Sisselog - kasutajatunnus, parool
 
 * Lobby
   - Create game button
@@ -17,7 +17,7 @@ Sisselog - kasutajatunnus, parool
   - mängijate arv, reeglid
 
 * Mängu loomine
-nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
+  nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
   - Game length
   - Players amount 3-6
   - Multiple player char
