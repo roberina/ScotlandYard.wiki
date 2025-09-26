@@ -36,9 +36,9 @@ kui on võimalik siis saad valida transpordi
 mängu saab alustada kui on vähemalt 3 mängijat
 
 * Kaart punktidena
- - saad suvalise koha 
- - igas punktis on korraga võimalik olla ainult üks mängija
- - liikuda saad sealt punktist trantsporti tokenite abil milleks on buss, metroo ja takso
+  - saad suvalise koha 
+  - igas punktis on korraga võimalik olla ainult üks mängija
+  - liikuda saad sealt punktist trantsporti tokenite abil milleks on buss, metroo ja takso
 
 * Käikude tegemine
 saad valida millega ja kuhu liigud
