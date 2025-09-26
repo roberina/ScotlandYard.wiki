@@ -13,9 +13,13 @@
   - Public games button
   - Profile
 
-* Mänguga liitumine
+* Public mängude list
   - public mängude list
   - mängijate arv, reeglid
+
+* Private mänguga liitumine
+  - Private mängu kood
+  - Mängijate arv, reeglid
 
 * Mängu loomine
   nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
