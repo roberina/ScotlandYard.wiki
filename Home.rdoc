@@ -7,6 +7,13 @@ saad sisse logida.
 Reg - tel nr/email, parool, kasutajatunnus
 Sisselog - kasutajatunnus, parool
 
+* Lobby
+  - Create game button
+  - Join game button
+  - Profile
+
+* Mänguga liitumine
+
 * Mängu loomine
 nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
  - Game length
@@ -15,14 +22,13 @@ nupp lobbys mille vajutades saad luua uue mängu ning valikus on
  - Mr x ( random, creator )
  - Private/Public game
 
+* Gameboard
+saad oma asukoha
+kui on võimalik siis saad valida transpordi 
+* Mängu alustamine
+mängu saab alustada kui on vähemalt 3 mängijat
+
 * Kaart punktidena
-
-* Lobby
-  - Create game button
-  - Join game button
-  - Profile
-
-* Mänguga liitumine
 
 * Käikude tegemine
 saad valida millega ja kuhu liigud
@@ -39,11 +45,5 @@ saad valida kas tahad rääkida kõigiga või ainult detektiividega
 * Mobiilivaade
 * Käikude ajalugu
 saad oma varasemaid mänge vaadata
-
-* Gameboard
-saad oma asukoha
-kui on võimalik siis saad valida transpordi 
-* Mängu alustamine
-mängu saab alustada kui on vähemalt 3 mängijat
 
 
