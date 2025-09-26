@@ -9,7 +9,8 @@
 
 * Lobby
   - Create game button
-  - Join game button
+  - Join private game button
+  - Public games button
   - Profile
 
 * Mänguga liitumine
