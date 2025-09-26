@@ -14,7 +14,6 @@
   - Profile
 
 * Public mängude list
-  - public mängude list
   - mängijate arv, reeglid
 
 * Private mänguga liitumine
@@ -30,10 +29,10 @@
   - Private/Public game
 
 * Gameboard
-saad oma asukoha
-kui on võimalik siis saad valida transpordi 
+  - saad oma asukoha
+  - kui on võimalik siis saad valida transpordi 
 * Mängu alustamine
-mängu saab alustada kui on vähemalt 3 mängijat
+  - mängu saab alustada kui on vähemalt 3 mängijat
 
 * Kaart punktidena
   - saad suvalise koha 
@@ -41,19 +40,19 @@ mängu saab alustada kui on vähemalt 3 mängijat
   - liikuda saad sealt punktist trantsporti tokenite abil milleks on buss, metroo ja takso
 
 * Käikude tegemine
-saad valida millega ja kuhu liigud
-mr x saab ka kasutada oma special kaarte 
+  - saad valida millega ja kuhu liigud
+  - mr x saab ka kasutada oma special kaarte 
 
 * Mängu lõpetamise tingimused
-kui käigu kaardid saavad otsa on mäng läbi
-kui detektiivid saavad mr x katte on läbi
+  - kui käigu kaardid saavad otsa on mäng läbi
+  - kui detektiivid saavad mr x katte on läbi
 
 * Vestlus
-saad kirjutada
-saad valida kas tahad rääkida kõigiga või ainult detektiividega
+  - saad kirjutada
+  - saad valida kas tahad rääkida kõigiga või ainult detektiividega
 
 * Mobiilivaade
 * Käikude ajalugu
-saad oma varasemaid mänge vaadata
+  - saad oma varasemaid mänge vaadata
 
 
