@@ -20,8 +20,7 @@
   - Private mängu kood
   - Mängijate arv, reeglid
 
-* Lobby loomine
-  nupp Main Menus mille vajutades saad luua uue mängu ning valikus on  
+* Mängu loomine
   - Game length
   - Players amount 3-6
   - Multiple player char
