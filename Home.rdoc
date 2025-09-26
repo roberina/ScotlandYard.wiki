@@ -11,9 +11,9 @@ nupp lobbys mille vajutades saad luua uue mängu ning valikus on
 * Kaart punktidena
 
 * Lobby
- - Create game button
- - Join game button
- - Profile
+  - Create game button
+  - Join game button
+  - Profile
 
 * Mänguga liitumine
 
