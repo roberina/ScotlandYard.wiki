@@ -3,7 +3,9 @@
 
 * Konto loomine
 saad registreerida ennast 
-saad sisse logida
+saad sisse logida. 
+Reg - tel nr/email, parool, kasutajatunnus
+Sisselog - kasutajatunnus, parool
 
 * Mängu loomine
 nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
