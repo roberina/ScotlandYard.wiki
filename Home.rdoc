@@ -28,11 +28,12 @@
   - Mr x ( random, creator )
   - Private/Public game
 
+* Mängu alustamine
+  - mängu saab alustada kui on vähemalt 3 mängijat
+
 * Gameboard
   - saad oma asukoha
   - kui on võimalik siis saad valida transpordi 
-* Mängu alustamine
-  - mängu saab alustada kui on vähemalt 3 mängijat
 
 * Kaart punktidena
   - saad suvalise koha 
