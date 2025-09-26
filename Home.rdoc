@@ -50,7 +50,7 @@
   - saad kirjutada
   - saad valida kas tahad rääkida kõigiga või ainult detektiividega
 
-* Käikude ajalugu
+* Mängude ajalugu
   - saad oma varasemaid mänge vaadata
 
 * Mobiilivaade
