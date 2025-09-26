@@ -35,6 +35,7 @@
   - saad suvalise koha 
   - igas punktis on korraga võimalik olla ainult üks mängija
   - liikuda saad sealt punktist trantsporti tokenite abil milleks on buss, metroo ja takso
+  - võimalikud käigud on esile tõstetud
 
 * Käikude tegemine
   - saad valida millega ja kuhu liigud
