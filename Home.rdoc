@@ -1,5 +1,10 @@
 1. Welcome to the ScotlandYard wiki!
 
+
+* Konto loomine
+saad registreerida ennast 
+saad sisse logida
+
 * Mängu loomine
 nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
  - Game length
@@ -28,10 +33,6 @@ kui detektiivid saavad mr x katte on läbi
 * Vestlus
 saad kirjutada
 saad valida kas tahad rääkida kõigiga või ainult detektiividega
-
-* Konto loomine
-saad registreerida ennast 
-saad sisse logida
 
 * Mobiilivaade
 * Käikude ajalugu
