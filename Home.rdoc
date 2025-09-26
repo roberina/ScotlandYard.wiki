@@ -7,7 +7,7 @@
   - Reg - tel nr/email, parool, kasutajatunnus
   - Sisselog - kasutajatunnus, parool
 
-* Lobby
+* Main Menu
   - Create game button
   - Join private game button
   - Public games button
@@ -20,7 +20,7 @@
   - Private mängu kood
   - Mängijate arv, reeglid
 
-* Mängu loomine
+* Lobby loomine
   nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
   - Game length
   - Players amount 3-6
@@ -31,11 +31,8 @@
 * Mängu alustamine
   - mängu saab alustada kui on vähemalt 3 mängijat
 
-* Gameboard
-  - saad oma asukoha
-  - kui on võimalik siis saad valida transpordi 
 
-* Kaart punktidena
+* Gameboard
   - saad suvalise koha 
   - igas punktis on korraga võimalik olla ainult üks mängija
   - liikuda saad sealt punktist trantsporti tokenite abil milleks on buss, metroo ja takso
