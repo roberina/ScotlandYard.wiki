@@ -13,16 +13,16 @@ Sisselog - kasutajatunnus, parool
   - Profile
 
 * Mänguga liitumine
- - public mängude list
- - mängijate arv, reeglid
+  - public mängude list
+  - mängijate arv, reeglid
 
 * Mängu loomine
 nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
- - Game length
- - Players amount 3-6
- - Multiple player char
- - Mr x ( random, creator )
- - Private/Public game
+  - Game length
+  - Players amount 3-6
+  - Multiple player char
+  - Mr x ( random, creator )
+  - Private/Public game
 
 * Gameboard
 saad oma asukoha
