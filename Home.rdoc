@@ -21,7 +21,7 @@
   - Mängijate arv, reeglid
 
 * Lobby loomine
-  nupp lobbys mille vajutades saad luua uue mängu ning valikus on  
+  nupp Main Menus mille vajutades saad luua uue mängu ning valikus on  
   - Game length
   - Players amount 3-6
   - Multiple player char
